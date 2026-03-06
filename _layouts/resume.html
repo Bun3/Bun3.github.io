@@ -1,0 +1,84 @@
+---
+layout: default
+---
+{% include lang.html %}
+
+<link rel="stylesheet" href="{{ '/assets/css/resume.css' | relative_url }}">
+
+<article class="px-1">
+  <div class="resume-header">
+    {% assign tab_key = page.title | downcase %}
+    {% assign title = site.data.locales[lang].tabs[tab_key] | default: page.title %}
+    <h1 class="dynamic-title">
+      <b>{{ title }}</b>
+    </h1>
+    <button id="print-resume" type="button" onclick="window.print()"><i class="fas fa-file-pdf"></i> PDF로 출력</button>
+  </div>
+  <div class="a4-container">
+    <div class="a4-content">
+      {{ content }}
+    </div>
+  </div>
+</article>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    var content = document.querySelector('.a4-content');
+    var container = document.querySelector('.a4-container');
+    if (!content || !container) return;
+
+    // Read A4 dimensions from CSS variables
+    var rootStyle = getComputedStyle(document.documentElement);
+    var a4Height = rootStyle.getPropertyValue('--a4-height').trim();
+    var a4PaddingY = rootStyle.getPropertyValue('--a4-padding-y').trim();
+
+    // Measure content area height: a4-height - 2 * a4-padding-y
+    var ruler = document.createElement('div');
+    ruler.style.cssText = 'position:absolute;visibility:hidden;height:calc(' + a4Height + ' - 2 * ' + a4PaddingY + ');';
+    document.body.appendChild(ruler);
+    var maxHeight = ruler.getBoundingClientRect().height;
+    document.body.removeChild(ruler);
+
+    // Collect all top-level child elements
+    var children = Array.from(content.children);
+    var pages = [];
+    var currentPage = createPage();
+
+    children.forEach(function (child) {
+      currentPage.appendChild(child);
+
+      // Check if page content overflows using scrollHeight vs clientHeight
+      // clientHeight = content area inside padding, scrollHeight = actual content size
+      if (currentPage.scrollHeight > currentPage.clientHeight && currentPage.children.length > 1) {
+        // Overflowed - move this child to a new page
+        currentPage.removeChild(child);
+        pages.push(currentPage);
+        currentPage = createPage();
+        currentPage.appendChild(child);
+      }
+    });
+
+    if (currentPage.children.length > 0) {
+      pages.push(currentPage);
+    }
+
+    // Replace content with paginated pages, adding break indicators between them
+    container.innerHTML = '';
+    pages.forEach(function (page, i) {
+      container.appendChild(page);
+      if (i < pages.length - 1) {
+        var breakEl = document.createElement('div');
+        breakEl.className = 'a4-page-break';
+        breakEl.innerHTML = '<span>' + (i + 1) + ' / ' + pages.length + ' 페이지</span>';
+        container.appendChild(breakEl);
+      }
+    });
+
+    function createPage() {
+      var page = document.createElement('div');
+      page.className = 'a4-page';
+      container.appendChild(page);
+      return page;
+    }
+  });
+</script>
