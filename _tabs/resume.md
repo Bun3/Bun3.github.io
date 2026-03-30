@@ -4,89 +4,81 @@ icon: fas fa-address-card
 order: 4
 ---
 
-## 인적사항
+# 이력서 |  강영찬
+## 게임 클라이언트 프로그래머
 
-**홍길동** · 소프트웨어 엔지니어
+* * *
+유연하고 확장 가능한 설계로 탄탄한 게임을 만들어 왔습니다.  
+**데이터 주도적인 구조**는 콘텐츠 확장의 유연성을 만들고, **안정적인 런타임 환경**은 그 구조가 실제로 힘을 발휘할 수 있는 토대가 됩니다.  
+이 두 가지가 갖춰질 때 **다양한 시도와 빠른 검증**으로 더 좋은 게임을 만들어갈 수 있다고 생각합니다.  
+앞으로도 이 가치관을 바탕으로 게임의 가능성을 넓혀가며 즐겁게 개발하겠습니다.
+* * *
 
-- Email: example@email.com
-- GitHub: github.com/username
-- Blog: username.github.io
+**DEV**  
+[![GitHub](https://img.shields.io/badge/-Bun3-181717?style=flat&logo=github)](https://github.com/Bun3) [![githubpages](https://img.shields.io/badge/-bun3.github.io-181717?style=flat&logo=githubpages)](https://bun3.github.io)  
+**연락처**  
+[![Email](https://img.shields.io/badge/-bun3.dev@gmail.com-181717?style=flat&logo=gmail)](mailto:bun3.dev@gmail.com) ![Phone](https://img.shields.io/badge/📞-%2B821031488229-181717?style=flat&logo=phone)  
+**프로필**  
+[![Steam](https://img.shields.io/badge/-BunE-181717?style=flat&logo=steam)](https://steamcommunity.com/profiles/76561198319299634/)
 
----
+* * *
 
-## 경력
+## 경력 *5년 4개월*
 
-### ABC 회사 — 백엔드 개발자
-*2023.01 ~ 현재*
+### 퍼즐몬스터즈 - *2023.06~2025.12 (2년 7개월)*
+클라이언트 프로그래머 · 개발 리드 · 6000~7000만원
+**전사 프로젝트 공통** *2023.06~2025.12 Unity 기반 전사 공용 프레임워크 설계 및 개발 표준화*
+- Zero-Allocation 코드 베이스 구축 **(런타임 GC 할당 구조적 차단, 표준화 된 안정적 앱 환경 기반 구축)**
+- UI 제네릭 컴포넌트 규격화 및 UPM 모듈 배포 **(전사 프로젝트 UI 개발 표준 통일)**
+- 데이터 모델 기반 쿼리 구조의 레드닷 시스템 설계 **(레드닷 코드 중복 제거 및 추가 공수 최소화)**
+- 팝업 단위 아틀라스 할당 구조 및 자동화 파이프라인 설계 **(UI 텍스처 스위칭 드로우콜 문제 해결)**
 
-- 주요 서비스 API 설계 및 개발
-- 시스템 성능 최적화
+**돌격! 햄스터** 개발 리드 *2025.01~2025.12 모바일 백팩 하이브리드 캐주얼 / Unity*
+- 결정론적 락스텝 넷코드 기반 인게임 프레임워크 설계 **(동기화 안정성 및 네트워크 대역폭 확보)**
+- 커스텀 Json 스키마 기반 인터프리터 구현 **(무빌드 데이터 패치 게임 로직 수정·확장 환경 조성)**
+- 데이터 주도형 비동기 UI 프레임워크 및 가변 데이터 바인딩 구조 설계 **(단일 레이아웃 범용성 극대화)**
 
-### XYZ 스타트업 — 풀스택 개발자
-*2021.06 ~ 2022.12*
+**닌자 키우기** 라이브 개발 전담 및 최적화 *2023.08~2025.12 모바일 온라인 2D 키우기 / Unity*
+- 화면 단위 렌더링 퍼포먼스 최적화 **(기존 병목 상황 대비 드로우콜 약 62% 저감 *400 → 150*)**
+- Dirty 마킹 기반 UI 갱신 구조 리팩토링 **(프레임 내 중복 호출 차단, 런타임 병목·프리징 해결)**
+- 초기 데이터 로딩 구조 최적화 **(로딩 시간 약 83% 단축 120초→20초, 유저 진입 성공률 약 7% 향상)**
 
-- 웹 애플리케이션 개발 및 운영
-- CI/CD 파이프라인 구축
+**닌자 서바이벌** 라이브 개발 전담 및 최적화 *2023.06~2025.12 모바일 온라인 협동 서바이벌 / Unity*
+- 데미지 표기 방식 Sprite Renderer → Custom Shader 파티클 전환 **(병목 상황 기준 약 20%의 프레임 향상)**
+- 기존 하드코딩 기반 구조에서 데이터 주도 패치 시스템으로 전환 **(약 7개월간 무빌드 라이브 운영)**
 
----
+**Idle-Z** 핵심 시스템 개발 *2024.03~2024.09 모바일 온라인 3D 키우기 / Unity*
+- Vertex Animation Texture 기반 유닛 렌더링 시스템 구축 **(다수 유닛 표시 환경 퍼포먼스 확보)**
+- Unity Timeline 기반 전투 시스템 설계 **(에디터 프리뷰 상 연출 확인이 가능한 고효율 환경 구축)**
 
-## 기술 스택
+* * *
 
-- **Backend**: Java, Spring Boot, Python
-- **Frontend**: React, TypeScript
-- **Database**: PostgreSQL, Redis
-- **DevOps**: Docker, GitHub Actions
+### 팩토리얼게임즈 *2020.09~2023.05 (2년 9개월)*
+JC · 클라이언트 · 사원 · 3500~4000만원  
+**Just Cause Mobile** 개발 및 소프트 런칭 참여 *2020.09~2023.02*  
+*UE4 기반 모바일 슈팅 액션 MMORPG / 데디케이티드 서버 환경*
+- **시스템 구조 설계 및 리팩토링**
+  - 데이터 주도 진입·흐름 로직 기반 가이드 튜토리얼 설계 **(데이터 패치만으로 튜토리얼 수정 가능)**
+  - 캐릭터 액션·상태 동기화 네트워크 구조 리팩토링 **(유저간 불일치 현상 제거)** 
+  - 캐릭터·탈것 클래스 SOLID 기반 리팩토링 **(관련 기능·구조 확장성 및 유지보수성 확보)**
+- **서버 퍼포먼스·운용 비용 최적화** 
+  - 프로파일링 기반 리소스 메모리 최적화 **(사용량 약 15% 감소)**
+  - Replication Grpah 기반 CPU 부하·네트워크 트래픽 최적화 **(대규모 접속 환경 안정성 확보)**
+- **크리티컬 이슈 해결 및 소프트 런칭 안정화**
+  - World Time 부동소수점 누적 오차 엔진·GAS 레벨 수정 **(서버 장기 구동 시 타이머·쿨다운 오작동 해결)**
+  - 버튼 내 전역 단위 단일 입력 제어 로직 설계 **(모바일 멀티 터치 UI 중복 실행 방지)**
 
-## 기술 스택
+  
+* * *
+## 스킬
+**핵심 보유 스킬**
+> C++, UnrealEngine (UE4, UE5)
+> C#, Unity
 
-- **Backend**: Java, Spring Boot, Python
-- **Frontend**: React, TypeScript
-- **Database**: PostgreSQL, Redis
-- **DevOps**: Docker, GitHub Actions
+**개발 환경 및 도구 구축**
+> JavaScript, TypeScript, Python, YAML​  
 
-## 기술 스택
-
-- **Backend**: Java, Spring Boot, Python
-- **Frontend**: React, TypeScript
-- **Database**: PostgreSQL, Redis
-- **DevOps**: Docker, GitHub Actions
-
-## 기술 스택
-
-- **Backend**: Java, Spring Boot, Python
-- **Frontend**: React, TypeScript
-- **Database**: PostgreSQL, Redis
-- **DevOps**: Docker, GitHub Actions
-
----
-
-## 프로젝트
-
-### 프로젝트 A — 개인 프로젝트
-*2024.01 ~ 2024.06*
-
-프로젝트 설명을 여기에 작성합니다.
-
-- 주요 기능 및 성과
-- 사용 기술
-
-### 프로젝트 B — 팀 프로젝트
-*2023.06 ~ 2023.12*
-
-프로젝트 설명을 여기에 작성합니다.
-
-- 주요 기능 및 성과
-- 사용 기술
-
----
-
-## 학력
-
-### OO대학교 — 컴퓨터공학과
-*2017.03 ~ 2021.02*
-
----
-
-## 자격증 / 수상
-
-- 정보처리기사 (2021)
+* * *
+## 학력 | 고등학교 졸업
+**서울디지텍고등학교**  *2018~2021* (졸업) 
+* * *
